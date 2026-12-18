@@ -21,7 +21,7 @@ chrono = { version = "0.4", features = ["serde", "clock"] }
 hkdf = "0.13"
 hmac = "0.13"
 libc = "0.2"
-maud = { version = "0.27", features = ["axum"] }
+maud = { version = "0.28", features = ["axum"] }
 rand = "0.10"
 rpassword = "7"
 sha2 = "0.11"
@@ -40,7 +40,7 @@ tokio-util = "0.7.19"
 tower-http = { version = "0.7.0", features = ["trace", "timeout", "compression-gzip", "compression-br"] }
 tracing = "0.1.44"
 tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
-email_address = "0.2.9"
+email_address = "0.3.0"
 lettre = { version = "0.11.23", default-features = false, features = ["builder", "smtp-transport", "tokio1", "tokio1-rustls", "webpki-roots", "pool", "ring"] }
 async-trait = "0.1.92"
 
@@ -53,4 +53,4 @@ rmcp = { version = "3.1.2", default-features = false, features = ["client", "tra
 futures = "0.3"
 # Must match rmcp's SSE types used by the conformance-test transport.
 sse-stream = "0.2.5"
-jsonschema = { version = "0.60.0", default-features = false }
+jsonschema = { version = "0.66.0", default-features = false }
