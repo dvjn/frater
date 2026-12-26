@@ -23,7 +23,7 @@ hmac = "0.13"
 libc = "0.2"
 maud = { version = "0.27", features = ["axum"] }
 rand = "0.10"
-rpassword = "7"
+rpassword = "8"
 sha2 = "0.11"
 subtle = "2.6"
 thiserror = "2"
